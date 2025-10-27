@@ -1,8 +1,8 @@
 from pico2d import *
 from boy import Boy
 from grass import Grass
+from grass_B import Grass_B
 import game_world
-
 # Game object class here
 
 
@@ -27,6 +27,11 @@ def reset_world():
 
     grass = Grass()
     game_world.add_object(grass, 2) # 게임 월드에 잔디 객체 추가
+
+    grass_B = Grass_B()
+    game_world.add_object(grass_B, 0) # 게임 월드에 잔
+
+
 
 
 def update_world():

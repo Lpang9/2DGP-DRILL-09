@@ -1,7 +1,7 @@
 from pico2d import load_image
 
 
-class Grass:
+class Grass_B:
     def __init__(self):
         self.image = load_image('grass.png')
 
