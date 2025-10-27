@@ -26,7 +26,7 @@ def reset_world():
     game_world.add_object(boy, 1)
 
     grass = Grass()
-    game_world.add_object(grass, 0) # 게임 월드에 잔디 객체 추가
+    game_world.add_object(grass, 2) # 게임 월드에 잔디 객체 추가
 
 
 def update_world():
